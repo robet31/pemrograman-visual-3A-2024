@@ -1,1 +1,1 @@
-test: add unit test for edge case - 2026-11-28
+fix: prevent crash on malformed request - 2026-11-28
