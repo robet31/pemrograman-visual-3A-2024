@@ -1,1 +1,1 @@
-fix: prevent crash on malformed request - 2026-11-28
+fix: resolve race condition on async - 2026-11-29
